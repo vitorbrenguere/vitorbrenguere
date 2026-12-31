@@ -1,16 +1,25 @@
-## Hi there 👋
+# Vitor Brenguere
 
-<!--
-**vitorbrenguere/vitorbrenguere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas (FIAP)** e **Estagiário de Desenvolvimento Frontend & Mobile na Cyrrus**.  
+Em transição para engenharia de software **backend e full-stack**, com foco em **Java / Spring Boot**, **C# / .NET** e **TypeScript**, priorizando código limpo, arquitetura modular e testes automatizados.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack Principal
+
+![Minhas Stacks](https://skillicons.dev/icons?i=java,spring,cs,dotnet,ts,nodejs,angular,react,html,scss,mysql,firebase,docker,git,github&theme=dark)
+
+
+---
+
+### Projetos em Destaque
+* **[one-pulse](https://github.com/vitorbrenguere/one-pulse)** — Aplicação full-stack com React, Node.js/Express, MySQL e suíte de testes automatizados (TDD).
+* **[copilot-hybrid](https://github.com/vitorbrenguere/copilot-hybrid)** — API em .NET 10 / C# com RAG e roteamento FinOps para o mercado financeiro.
+* **[banco-vb](https://github.com/vitorbrenguere/banco-vb)** — Simulação bancária em C# / .NET com EF Core, SQLite, regras de transferência, Docker e testes com xUnit.
+* **[fintech-projeto](https://github.com/vitorbrenguere/fintech-projeto)** — Sistema financeiro full-stack com Java, Spring Boot, Oracle e ReactJS.
+
+---
+
+### Contato
+* **LinkedIn:** [linkedin.com/in/vitor-brenguere](https://www.linkedin.com/in/vitor-brenguere)
+* **Localização:** Santos - SP, Brasil
