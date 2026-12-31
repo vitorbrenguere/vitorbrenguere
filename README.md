@@ -1,5 +1,3 @@
-# Vitor Brenguere
-
 Estudante de **Análise e Desenvolvimento de Sistemas (FIAP)** e **Estagiário de Desenvolvimento Frontend & Mobile na Cyrrus**.  
 Em transição para engenharia de software **backend e full-stack**, com foco em **Java / Spring Boot**, **C# / .NET** e **TypeScript**, priorizando código limpo, arquitetura modular e testes automatizados.
 
